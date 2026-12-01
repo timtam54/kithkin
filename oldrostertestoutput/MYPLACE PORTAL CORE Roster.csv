@@ -1,0 +1,9 @@
+Service Date,Product name,Card ID,NDIS Number,Quantity,Customer name,Description,Unit price,Amount,Tax code name,Invoice Date
+05/06/2025,01_011_0107_1_1,CARD002,430000002,6.0,Jane Doe,Assistance With Self-Care,67.56,405.36,GST Free,05/06/2025
+05/06/2025,01_011_0107_1_1,CARD006,430000006,8.0,Tom Black,Assistance With Self-Care,67.56,540.48,GST Free,05/06/2025
+05/06/2025,04_590_0125_6_1,CARD006,430000006,4.95,Tom Black,Activity Based Transport,1.0,4.95,GST Free,05/06/2025
+15/06/2025,01_011_0107_1_1,CARD002,430000002,3.0,Jane Doe,Assistance With Self-Care,67.56,202.68,GST Free,15/06/2025
+15/06/2025,04_590_0125_6_1,CARD002,430000002,9.9,Jane Doe,Activity Based Transport,1.0,9.9,GST Free,15/06/2025
+15/06/2025,01_015_0107_1_1,CARD006,430000006,3.0,Tom Black,Community Participation,65.47,196.41,GST Free,15/06/2025
+15/06/2025,04_590_0125_6_1,CARD006,430000006,19.8,Tom Black,Activity Based Transport,1.0,19.8,GST Free,15/06/2025
+20/06/2025,01_011_0107_1_1,CARD006,430000006,8.0,Tom Black,Assistance With Self-Care,67.56,540.48,GST Free,20/06/2025

@@ -1,0 +1,50 @@
+Start,End,Employee,Location,Breaks,Shift Length,Work Type,Qualifications,Higher Classification,Notes,Role,Type,Status,Cost
+01/06/2025 09:00,01/06/2025 12:00,Worker A,Kith & Kin Association Limited / John Smith,,3,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,200
+01/06/2025 13:00,01/06/2025 16:00,Worker B,Kith & Kin Association Limited / John Smith,,3,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,200
+01/06/2025 10:00,01/06/2025 14:00,Worker C,Kith & Kin Association Limited / Alice Green,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,250
+02/06/2025 08:00,02/06/2025 12:00,Worker A,Kith & Kin Association Limited / John Smith,,4,Mileage 5km,,,,01_011_0107_1_1 SelfCare,Shift,Approved,250
+02/06/2025 09:00,02/06/2025 13:00,Worker D,Kith & Kin Association Limited / Alice Green,,4,Mileage 10km,,,,01_011_0107_1_1 SelfCare,Shift,Approved,250
+02/06/2025 14:00,02/06/2025 18:00,Worker E,Kith & Kin Association Limited / Greg Olsen,,4,Mileage 20km,,,,01_011_0107_1_1 SelfCare,Shift,Approved,250
+03/06/2025 07:00,03/06/2025 15:00,Worker A,Kith & Kin Association Limited / John Smith,,8,Normal,,,,04_591_0136_6_1 Group,Shift,Approved,600
+03/06/2025 09:00,03/06/2025 17:00,Worker B,Kith & Kin Association Limited / Alice Green,,8,Normal,,,,04_591_0136_6_1 Group,Shift,Approved,600
+04/06/2025 22:00,05/06/2025 06:00,Worker A,Kith & Kin Association Limited / John Smith,,8,Sleep A/L 11pm - 7am,,,,01_011_0107_1_1 SelfCare,Shift,Approved,500
+04/06/2025 22:00,05/06/2025 06:00,Worker C,Kith & Kin Association Limited / Alice Green,,8,Sleep A/L 11pm - 7am,,,,01_011_0107_1_1 SelfCare,Shift,Approved,500
+05/06/2025 09:00,05/06/2025 12:00,Worker F,Kith & Kin Association Limited / Jane Doe,,3,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,200
+05/06/2025 13:00,05/06/2025 16:00,Worker G,Kith & Kin Association Limited / Jane Doe,,3,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,200
+05/06/2025 09:00,05/06/2025 13:00,Worker F,Kith & Kin Association Limited / Tom Black,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,250
+05/06/2025 14:00,05/06/2025 18:00,Worker G,Kith & Kin Association Limited / Tom Black,,4,Mileage 5km,,,,01_011_0107_1_1 SelfCare,Shift,Approved,250
+06/06/2025 09:00,06/06/2025 13:00,Worker H,Kith & Kin Association Limited / Karen White,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,250
+06/06/2025 14:00,06/06/2025 18:00,Worker H,Kith & Kin Association Limited / Karen White,,4,Mileage 10km,,,,01_015_0107_1_1 Community,Shift,Approved,250
+07/06/2025 08:00,07/06/2025 12:00,Worker A,Kith & Kin Association Limited / Bob Brown,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,300
+07/06/2025 13:00,07/06/2025 17:00,Worker B,Kith & Kin Association Limited / Bob Brown,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,300
+08/06/2025 09:00,08/06/2025 13:00,Worker C,Kith & Kin Association Limited / Sue Grey,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,300
+08/06/2025 14:00,08/06/2025 18:00,Worker D,Kith & Kin Association Limited / Sue Grey,,4,Mileage 20km,,,,01_011_0107_1_1 SelfCare,Shift,Approved,300
+09/06/2025 06:00,09/06/2025 14:00,Worker E,Z shift,,8,Normal,,,Morning Z shift,01_011_0107_1_1 SelfCare,Shift,Approved,400
+09/06/2025 14:00,09/06/2025 22:00,Worker F,Z shift,,8,Normal,,,Afternoon Z shift,01_015_0107_1_1 Community,Shift,Approved,400
+09/06/2025 22:00,10/06/2025 06:00,Worker G,Z shift,,8,Normal,,,Overnight Z shift,01_011_0107_1_1 SelfCare,Shift,Approved,400
+10/06/2025 09:00,10/06/2025 12:00,Worker A,Kith & Kin Association Limited / Unknown Person,,3,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,200
+10/06/2025 13:00,10/06/2025 16:00,Worker B,Kith & Kin Association Limited / Another Stranger,,3,Mileage 5km,,,,01_011_0107_1_1 SelfCare,Shift,Approved,200
+11/06/2025 09:00,11/06/2025 12:00,Worker C,Kith & Kin Association Limited / John Smith,,3,Normal,,,,99_999_9999_9_9 MysteryProduct,Shift,Approved,200
+11/06/2025 13:00,11/06/2025 16:00,Worker D,Kith & Kin Association Limited / Alice Green,,3,Normal,,,,88_888_8888_8_8 AnotherUnknown,Shift,Approved,200
+12/06/2025 09:00,12/06/2025 11:00,Worker E,Kith & Kin Association Limited / John Smith,,2,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,150
+12/06/2025 11:00,12/06/2025 13:00,Worker F,Kith & Kin Association Limited / John Smith,,2,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,150
+12/06/2025 14:00,12/06/2025 16:00,Worker G,Kith & Kin Association Limited / John Smith,,2,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,150
+12/06/2025 09:00,12/06/2025 13:00,Worker H,Kith & Kin Association Limited / Bob Brown,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,250
+12/06/2025 14:00,12/06/2025 18:00,Worker A,Kith & Kin Association Limited / Bob Brown,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,250
+13/06/2025 09:00,13/06/2025 13:00,Worker B,Kith & Kin Association Limited / Sue Grey,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,300
+13/06/2025 14:00,13/06/2025 18:00,Worker C,Kith & Kin Association Limited / Sue Grey,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,300
+14/06/2025 07:00,14/06/2025 15:00,Worker A,Kith & Kin Association Limited / Greg Olsen,,8,Normal,,,,04_591_0136_6_1 Group,Shift,Approved,600
+14/06/2025 09:00,14/06/2025 17:00,Worker B,Kith & Kin Association Limited / Greg Olsen,,8,Normal,,,,04_591_0136_6_1 Group,Shift,Approved,600
+15/06/2025 09:00,15/06/2025 12:00,Worker D,Kith & Kin Association Limited / Jane Doe,,3,Mileage 10km,,,,01_011_0107_1_1 SelfCare,Shift,Approved,200
+15/06/2025 13:00,15/06/2025 16:00,Worker E,Kith & Kin Association Limited / Tom Black,,3,Mileage 20km,,,,01_015_0107_1_1 Community,Shift,Approved,200
+16/06/2025 09:00,16/06/2025 13:00,Worker F,Kith & Kin Association Limited / Karen White,,4,Normal,,,,07_101_0106_6_3 Coordination,Shift,Approved,400
+16/06/2025 14:00,16/06/2025 18:00,Worker G,Kith & Kin Association Limited / Karen White,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,300
+17/06/2025 09:00,17/06/2025 12:00,Worker H,Kith & Kin Association Limited / Mary White,,3,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,200
+17/06/2025 13:00,17/06/2025 16:00,Worker A,Kith & Kin Association Limited / Peter Blue,,3,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,200
+18/06/2025 22:00,19/06/2025 06:00,Worker B,Kith & Kin Association Limited / Bob Brown,,8,Sleep A/L 11pm - 7am,,,,01_011_0107_1_1 SelfCare,Shift,Approved,500
+18/06/2025 09:00,18/06/2025 17:00,Worker C,Kith & Kin Association Limited / Jane Doe,,8,Normal,,,,04_591_0136_6_1 Group,Shift,Approved,600
+19/06/2025 09:00,19/06/2025 11:00,Worker D,Kith & Kin Association Limited / Alice Green,,2,Mileage 5km,,,,01_011_0107_1_1 SelfCare,Shift,Approved,150
+19/06/2025 11:00,19/06/2025 13:00,Worker D,Kith & Kin Association Limited / Alice Green,,2,Mileage 5km,,,,01_011_0107_1_1 SelfCare,Shift,Approved,150
+20/06/2025 09:00,20/06/2025 13:00,Worker E,Kith & Kin Association Limited / Tom Black,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,250
+20/06/2025 14:00,20/06/2025 18:00,Worker F,Kith & Kin Association Limited / Tom Black,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,250
+21/06/2025 09:00,21/06/2025 17:00,Worker G,Z shift,,8,Mileage 10km,,,Z shift with mileage,01_011_0107_1_1 SelfCare,Shift,Approved,400

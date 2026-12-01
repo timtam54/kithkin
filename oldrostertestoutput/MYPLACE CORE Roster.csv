@@ -1,0 +1,33 @@
+Service Date,Product name,Card ID,NDIS Number,Quantity,Customer name,Description,Unit price,Amount,Tax code name,Invoice Date
+01/06/2025,01_011_0107_1_1,CARD005,430000005,4.0,Alice Green,Assistance With Self-Care,67.56,270.24,GST Free,01/06/2025
+01/06/2025,01_011_0107_1_1,CARD001,430000001,6.0,John Smith,Assistance With Self-Care,67.56,405.36,GST Free,01/06/2025
+02/06/2025,01_011_0107_1_1,CARD005,430000005,4.0,Alice Green,Assistance With Self-Care,67.56,270.24,GST Free,02/06/2025
+02/06/2025,04_590_0125_6_1,CARD005,430000005,9.9,Alice Green,Activity Based Transport,1.0,9.9,GST Free,02/06/2025
+02/06/2025,01_011_0107_1_1,CARD010,430000010,4.0,Greg Olsen,Assistance With Self-Care,67.56,270.24,GST Free,02/06/2025
+02/06/2025,04_590_0125_6_1,CARD010,430000010,19.8,Greg Olsen,Activity Based Transport,1.0,19.8,GST Free,02/06/2025
+02/06/2025,01_011_0107_1_1,CARD001,430000001,4.0,John Smith,Assistance With Self-Care,67.56,270.24,GST Free,02/06/2025
+02/06/2025,04_590_0125_6_1,CARD001,430000001,4.95,John Smith,Activity Based Transport,1.0,4.95,GST Free,02/06/2025
+04/06/2025,01_011_0107_1_1,CARD005,430000005,8.0,Alice Green,Assistance With Self-Care,67.56,540.48,GST Free,04/06/2025
+04/06/2025,01_832_0115_1_1,CARD005,430000005,1.0,Alice Green,Sleepover,280.0,280.0,GST Free,04/06/2025
+04/06/2025,01_011_0107_1_1,CARD001,430000001,8.0,John Smith,Assistance With Self-Care,67.56,540.48,GST Free,04/06/2025
+04/06/2025,01_832_0115_1_1,CARD001,430000001,1.0,John Smith,Sleepover,280.0,280.0,GST Free,04/06/2025
+07/06/2025,01_011_0107_1_1,CARD003,430000003,8.0,Bob Brown,Assistance With Self-Care,33.78,270.24,GST Free,07/06/2025
+07/06/2025,01_011_0107_1_1,CARD004,430000004,8.0,Mary White,Assistance With Self-Care,33.78,270.24,GST Free,07/06/2025
+08/06/2025,01_011_0107_1_1,CARD008,430000008,8.0,Peter Blue,Assistance With Self-Care,33.78,270.24,GST Free,08/06/2025
+08/06/2025,01_011_0107_1_1,CARD007,430000007,8.0,Sue Grey,Assistance With Self-Care,33.78,270.24,GST Free,08/06/2025
+08/06/2025,04_590_0125_6_1,CARD007,430000007,19.8,Sue Grey,Activity Based Transport,1.0,19.8,GST Free,08/06/2025
+10/06/2025,01_011_0107_1_1,Another Stranger missing in Customers.csv missing in Customers.csv,Another Stranger missing in Customers.csv missing in Customers.csv,3.0,Another Stranger missing in Customers.csv missing in Customers.csv,Assistance With Self-Care,67.56,202.68,GST Free,10/06/2025
+10/06/2025,04_590_0125_6_1,Another Stranger missing in Customers.csv missing in Customers.csv,Another Stranger missing in Customers.csv missing in Customers.csv,4.95,Another Stranger missing in Customers.csv missing in Customers.csv,Activity Based Transport,1.0,4.95,GST Free,10/06/2025
+10/06/2025,01_011_0107_1_1,Unknown Person missing in Customers.csv missing in Customers.csv,Unknown Person missing in Customers.csv missing in Customers.csv,3.0,Unknown Person missing in Customers.csv missing in Customers.csv,Assistance With Self-Care,67.56,202.68,GST Free,10/06/2025
+12/06/2025,01_011_0107_1_1,CARD003,430000003,8.0,Bob Brown,Assistance With Self-Care,33.78,270.24,GST Free,12/06/2025
+12/06/2025,01_011_0107_1_1,CARD001,430000001,6.0,John Smith,Assistance With Self-Care,67.56,405.36,GST Free,12/06/2025
+12/06/2025,01_011_0107_1_1,CARD004,430000004,8.0,Mary White,Assistance With Self-Care,33.78,270.24,GST Free,12/06/2025
+13/06/2025,01_011_0107_1_1,CARD008,430000008,8.0,Peter Blue,Assistance With Self-Care,33.78,270.24,GST Free,13/06/2025
+13/06/2025,01_011_0107_1_1,CARD007,430000007,8.0,Sue Grey,Assistance With Self-Care,33.78,270.24,GST Free,13/06/2025
+17/06/2025,01_011_0107_1_1,CARD004,430000004,3.0,Mary White,Assistance With Self-Care,67.56,202.68,GST Free,17/06/2025
+17/06/2025,01_011_0107_1_1,CARD008,430000008,3.0,Peter Blue,Assistance With Self-Care,67.56,202.68,GST Free,17/06/2025
+18/06/2025,01_011_0107_1_1,CARD003,430000003,8.0,Bob Brown,Assistance With Self-Care,33.78,270.24,GST Free,18/06/2025
+18/06/2025,01_832_0115_1_1,CARD003,430000003,1.0,Bob Brown,Sleepover,280.0,280.0,GST Free,18/06/2025
+18/06/2025,01_011_0107_1_1,CARD004,430000004,8.0,Mary White,Assistance With Self-Care,33.78,270.24,GST Free,18/06/2025
+19/06/2025,01_011_0107_1_1,CARD005,430000005,4.0,Alice Green,Assistance With Self-Care,67.56,270.24,GST Free,19/06/2025
+19/06/2025,04_590_0125_6_1,CARD005,430000005,9.9,Alice Green,Activity Based Transport,1.0,9.9,GST Free,19/06/2025

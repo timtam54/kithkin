@@ -1,0 +1,9 @@
+Start,End,Employee,Location,Breaks,Shift Length,Work Type,Qualifications,Higher Classification,Notes,Role,Type,Status,Cost
+01/06/2025 09:00,01/06/2025 12:00,Worker A,Kith & Kin Association Limited / John Smith,,3,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,200
+01/06/2025 10:00,01/06/2025 14:00,Worker B,Kith & Kin Association Limited / Jane Doe,,4,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,200
+02/06/2025 09:00,02/06/2025 11:00,Worker C,Kith & Kin Association Limited / Bob Brown,,2,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,150
+03/06/2025 13:00,03/06/2025 15:00,Worker A,Kith & Kin Association Limited / John Smith,,2,Mileage 10km,,,,01_011_0107_1_1 SelfCare,Shift,Approved,150
+04/06/2025 08:00,04/06/2025 10:00,Worker A,Kith & Kin Association Limited / John Smith,,2,Normal,,,,04_591_0136_6_1 Group,Shift,Approved,150
+05/06/2025 22:00,05/06/2025 23:00,Worker A,Kith & Kin Association Limited / John Smith,,1,Sleep A/L 11pm - 7am,,,,01_011_0107_1_1 SelfCare,Shift,Approved,100
+06/06/2025 09:00,06/06/2025 17:00,Worker D,Z shift,,8,Normal,,,Some notes,01_011_0107_1_1 SelfCare,Shift,Approved,300
+07/06/2025 09:00,07/06/2025 12:00,Worker E,Kith & Kin Association Limited / Unknown Person,,3,Normal,,,,01_011_0107_1_1 SelfCare,Shift,Approved,200

@@ -1,0 +1,9 @@
+Start,End,Employee,Location,Breaks,Shift Length,Work Type,Qualifications,Higher Classification,Notes,Role,Type,Status,Cost
+06/04/2026 08:00,06/04/2026 10:00,Demo A - Role present,Kith & Kin Association Limited / Martias House,,2h 0m,Normal,,,PLEASE ATTEND SHIFT,01_806_0115_1_1  Assistance in Supported Independent Living - Standard - Public Holiday,Shift,Published,200
+06/04/2026 08:00,06/04/2026 10:00,Demo B - Role blank falls back to Work Type,Kith & Kin Association Limited / Martias House,,2h 0m,01_806_0115_1_1 Public Holiday work,,,PLEASE ATTEND SHIFT,,Shift,Published,200
+07/04/2026 09:00,07/04/2026 12:00,Demo C - Role blank falls back to Work Type,Kith & Kin Association Limited / 3 Wallace Cct,,3h 0m,01_801_0115_1_1 Weekday support long text,,,PLEASE ATTEND SHIFT,,Shift,Published,300
+07/04/2026 09:00,07/04/2026 12:00,Demo D - Role blank falls back to Work Type,Kith & Kin Association Limited / Paul Kumsing - House,,3h 0m,04_102_0136_6_1 Group activities extras,,,PLEASE ATTEND SHIFT,,Shift,Published,300
+08/04/2026 09:00,08/04/2026 12:00,Demo E - Role blank Work Type blank Notes has code,Kith & Kin Association Limited / Martias House,,3h 0m,,,,01_802_0115_1_1 Weekday evening notes,,Shift,Published,300
+08/04/2026 09:00,08/04/2026 12:00,Demo F - Role blank Work Type blank Notes has code,Kith & Kin Association Limited / 3 Wallace Cct,,3h 0m,,,,01_804_0115_1_1 Saturday support notes,,Shift,Published,300
+09/04/2026 09:00,09/04/2026 12:00,Demo G - Role blank Work Type non-NDIS Notes has code,Kith & Kin Association Limited / Paul Kumsing - House,,3h 0m,Normal,,,01_805_0115_1_1 Sunday shift notes here,,Shift,Published,300
+09/04/2026 20:00,09/04/2026 23:00,Demo H - Role blank all fallbacks empty,Kith & Kin Association Limited / Martias House,,3h 0m,,,,,,Shift,Published,300
